@@ -1,0 +1,103 @@
+body {
+	background-color:#f4f1ea;
+	color: #333333;
+	font-family:sans-serif;
+}
+
+
+h1{
+	font-size:2.5em;
+	text-align:center;
+}
+
+h2{
+	color:#2e7d32;
+}
+
+ul li a {
+  
+  color: green;
+
+}
+
+footer{
+
+}
+.tarjeta{
+	width:600px;
+	background-color:white;
+	border: 2px solid #2e7d32;
+	padding:20px;
+	margin-top:20px;
+	margin-bottom:20px;
+	margin-right:auto;
+	margin-left:auto;
+}
+
+.subtitulo {
+	font-style: italic;
+	color: grey;
+	text-align:center;
+}
+
+.destacado{
+	font-weight:bold;
+}
+
+.etiqueta{
+	position: absolute;
+	top:10px;
+	right:10px;
+	background-color:orange;
+	color: white;
+	padding:4px 8px;
+}
+
+.foto{
+	border: 3px solid silver;
+	padding: 5px;
+	width:180px;
+	float:left;
+	margin-right:15px;
+}
+
+.caja{
+	width:160px;
+	padding:10px;
+	border:2px solid green;
+	margin-bottom:10px;
+}
+
+.zona{
+	height:220px;
+	border-style:dashed;
+}
+
+.col-der {
+	width:35%;
+	float:right;
+}
+
+.col-izq {
+	width:60%;
+	float:left;
+}
+
+#caja1{
+	background-color:seagreen;
+	position:static;
+}
+
+#caja2{
+	background-color:yellow;
+	position:relative;
+	top:20px;
+	left:40px;
+}
+
+#caja3{
+	background-color:blue;
+	position:absolute;
+	bottom:10px;
+
+}

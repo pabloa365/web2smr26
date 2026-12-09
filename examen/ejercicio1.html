@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Club Senderista Sierra Norte</title>
+</head>
+<body>
+<header>
+
+<h1>Club Senderis Sierra Norte</h1>
+</header>
+	<nav>	
+	<ul>
+		<li> <a href="#rutas">Rutas</a></li>
+		<li> <a href="#calendario">Calendario</a></li>
+		<li> <a href="#inscripcion">Inscripcion</a></li>
+	</ul>
+    </nav>
+<main>
+  	<section id="rutas">
+  			<h2>Proximas rutas</h2>
+  		<ol>
+  			<img src="./img/montana.svg" alt="Imagen montaña">
+  			<!-- El alt se utiliza para "describir" de cierta forma la imagen utilizado para la gente con problemas de vista o que sean ciegos-->
+  			<p>Paisaje de la Sierra Norte</p>
+
+  			<li>Ruta del Cares</li>
+  			<ol type="">
+  				<li style="list-style-type: circle">Hora de salida: 8:00</li>
+  				<li style="list-style-type: circle">Material: botas de montaña y agua</li>
+  			</ol>	
+  			<li>La pedriza</li>
+  			<li>Camino Schmid</li>	
+
+  			<p>Mas información sobre este deporte en <a href="https://es.wikipedia.org/wiki/Senderismo" target="_blank">Wikipedia</a></p>
+  			
+  			</ol>
+  		
+  		</section>
+
+
+ <section id="calendario">
+ <h2>Calendario de salidas</h2>
+
+<table border="3">
+		<caption style="">Salidas del proximo trimestre</caption>
+		<tr>
+			
+			<th>Ruta</th>
+			<th>Dificultad</th>
+			<th>Fecha</th>
+			<th>Distancia (km)</th>
+			
+		</tr>
+		<tr>
+			<td>Ruta del Cares</td>
+			<td> Media </td>
+			<td> 12/12/2026 </td>
+			<td> 24 </td>
+			
+		</tr>
+
+		<tr>
+			<td>La Pedriza</td>
+			<td> Alta </td>
+			<td> 09/01/2027 </td>
+			<td> 10 </td>
+			
+		</tr>
+			
+		<tr>
+			<td>Camino Schmid</td>
+			<td> Baja </td>
+			<td> 23/01/2027 </td>
+			<td> 8 </td>
+			
+		</tr>
+		
+		<tr>
+			<td colspan="3">Total de kilómetros</td>
+			<td>42</td>
+		
+		</tr>
+		<tr>
+			
+			
+		</tr>
+	</table>
+</section>
+
+
+<section id="inscripcion">
+ <h2>Inscripcion</h2>
+
+<form action="" method="get">
+        
+        <fieldset>
+            <legend>Datos de inscripcion</legend>
+            
+            <label for="txtNombre">Nombre:</label>
+            <input type="text" name="txtNombre" id="txtNombre" required autofocus>
+            <p>
+            <label for="txtcorreo">Correo electrónico:</label>
+            <input type="email" name="txtcorreo" id="txtcorreo" required autofocus>
+        </p>
+            <p>
+            <label for="sruta">Ruta elegida</label>
+            <select id="sruta" name="sruta">
+                <option value="Ruta del Cares"> Ruta del Cares</option>
+                 <option value="La pedriza">La pedriza</option> 
+                 <option value="Camino Schimd">Camino Schimd</option> 
+             </select>
+             </p>
+             <p>
+             	Nivel:
+            <input type="radio" name="Principiante" id="Principiante" value="V">
+            <label for="Principiante">Principiante</label>
+            <input type="radio" name="Intermedio" id="Intermedio" value="A">
+            <label for="Intermedio">Intermedio</label>
+            <input type="radio" name="Experto" id="Experto" value="M">
+            <label for="Experto">Experto</label>
+            </p>
+            <p>
+            Material que necesita:
+            <input type="checkbox" name="chkbastones" id="chkbastones" value="1" checked>
+            <label for="chkbastones">Bastones</label>
+            <input type="checkbox" name="chkfrontal" id="chkfrontal" value="1">
+            <label for="chkfrontal">Frontal</label>
+            </p>
+            <p>
+            <label for="txtcomentario">Comentarios:</label>
+            <input type="url" name="txtcomentario" id="txtcomentario" 
+            placeholder="" size="50">
+            </p>
+            <p>
+            <input type="checkbox" name="chkcondiciones" id="chkcondiciones" value="1" checked>
+            <label for="chkcondiciones" required autofocus >Acepto las condiciones </label>
+            </p>
+            <p>
+            <input type="submit" id="btnEnviar" value="Enviar">
+        	<input type="reset" id="btnBorrar" value="Borrar">
+        </p> 
+        </fieldset>
+    </form>
+</section>
+
+       
+ <footer>
+            <p>2026 Club Senderista Sierra Norte  <a href="mailto:info@clubsenderista.es">info@clubsenderista.es</a></p>
+ </footer>
+
+</body>
+</html>

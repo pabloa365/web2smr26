@@ -1,0 +1,16 @@
+.caja1 {
+	position:static;
+	border-color:red;
+	border-style:solid;
+	width:300px;
+	height:300px;
+}
+
+.parrafo2 {
+	color:pink;
+	text-align: center;
+}
+
+.ayuda {
+	color:red;
+}
