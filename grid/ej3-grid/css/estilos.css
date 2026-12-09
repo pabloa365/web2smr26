@@ -1,3 +1,14 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
+	width:90%;
+	margin:auto;
+}
+
 .cabecera{
 	background-color: #e9eaea;
 	grid-area:header;
