@@ -1,0 +1,17 @@
+.grid_container{
+	margin:auto;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	width: 90%;
+	align-items: center;
+	gap: 1em;
+	padding: 100px;
+}
+.mi_tarjeta{
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
